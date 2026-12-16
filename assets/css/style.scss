@@ -80,6 +80,21 @@ body.home h2 {
   clear: right;
 }
 
+/* 글 태그. 목록 위의 태그 줄에서는 고른 태그를 굵게 보인다. */
+.tag {
+  margin-left: 4px;
+  white-space: nowrap;
+}
+
+.tags .tag {
+  margin: 0 10px 0 0;
+}
+
+.tags .tag.on {
+  font-weight: 700;
+  color: #222;
+}
+
 @media print, screen and (max-width: 480px) {
   .profile-photo {
     width: 96px;

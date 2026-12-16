@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1>
+<p><small>{{ page.date | date: "%Y-%m-%d" }}{% if page.platform %} · {{ page.platform | escape }}{% endif %}{% if page.rating %} · {{ page.rating | escape }}{% endif %}{% for tag in page.tags %} <a class="tag" href="/writings/#{{ tag | url_encode }}">#{{ tag | escape }}</a>{% endfor %}</small></p>
+
+{{ content }}
+
+<p><a href="/writings/">← 목록으로</a></p>

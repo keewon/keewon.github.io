@@ -1,1 +1,14 @@
 theme: jekyll-theme-minimal
+
+# 글 날짜를 한국 시간으로 본다. UTC 로 두면 오전 9시 전에 올린 그날 글이
+# 미래 글로 취급되어 빌드에서 빠진다.
+timezone: Asia/Seoul
+
+# writings/_posts 의 글. 카테고리(writings)는 디렉토리 이름에서 자동으로 붙는다.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /:categories/:year-:month-:day-:title/

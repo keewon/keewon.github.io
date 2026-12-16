@@ -42,3 +42,11 @@ https://keewon.github.io/
 - **platform, rating** 은 게임 글에만 생기고, 비워두면 표시되지 않는다.
 - **사진**은 `writings/img/` 에 두고 `![](/writings/img/파일명.jpg)` 처럼 절대경로로 넣는다.
 - 저장소가 공개이므로 쓰다 만 글도 푸시하면 보인다.
+
+## Favorites 에 작품 넣기
+
+`favorites/index.md` 에 한 줄씩 추가하고 커밋, 푸시한다. 저자, 감상, 글 링크는 생략할 수 있다.
+
+```
+ - 제목 - 만든 사람 · 한 줄 감상 · [글](/writings/날짜-제목/)
+```

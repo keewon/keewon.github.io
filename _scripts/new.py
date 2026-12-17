@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "writings" / "_posts"
 # 오타로 태그가 늘어나지 않게 여기 있는 것만 받는다. 새 태그는 여기에 추가.
-TAGS = ["게임", "책", "만화", "꿈", "소설", "잡담", "NetHack"]
+TAGS = ["게임", "책", "만화", "꿈", "소설", "시", "잡담", "NetHack"]
 
 
 def slugify(title):

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" fill="#2c2c2e"/>
+  <!-- 접힌 지도 세 폭 -->
+  <path d="M30 52 L68 40 L112 52 L150 40 L150 136 L112 148 L68 136 L30 148 Z" fill="#f0f0f0"/>
+  <path d="M68 40 L112 52 L112 148 L68 136 Z" fill="#e0e0e0"/>
+  <!-- 길과 공원 -->
+  <path d="M30 112 C60 100 80 122 112 106 S140 92 150 98" fill="none" stroke="#2980b9" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="132" cy="124" r="10" fill="#27ae60"/>
+  <circle cx="48" cy="72" r="8" fill="#27ae60"/>
+  <!-- 사진 카드 -->
+  <g transform="rotate(-8 56 120)">
+    <rect x="34" y="100" width="44" height="38" rx="4" fill="#fff" stroke="#3a3a3c" stroke-width="3"/>
+    <rect x="39" y="105" width="34" height="22" fill="#2980b9"/>
+    <path d="M39 127 L52 114 L60 121 L66 116 L73 123 L73 127 Z" fill="#27ae60"/>
+    <circle cx="66" cy="110" r="3" fill="#f0f0f0"/>
+  </g>
+  <!-- 핀 -->
+  <path d="M100 20 C82 20 70 33 70 49 C70 70 100 100 100 100 C100 100 130 70 130 49 C130 33 118 20 100 20 Z" fill="#e74c3c" stroke="#1c1c1e" stroke-width="4"/>
+  <circle cx="100" cy="49" r="11" fill="#fff"/>
+</svg>

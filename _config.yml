@@ -12,3 +12,7 @@ defaults:
     values:
       layout: post
       permalink: /:categories/:year-:month-:day-:title/
+
+# 검색엔진용 /sitemap.xml 을 만든다. robots.txt 에서 이 주소를 알려 준다.
+plugins:
+  - jekyll-sitemap
